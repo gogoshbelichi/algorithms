@@ -1,0 +1,14 @@
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\bin\Debug\net9.0\GCD-Euclidean-algo.exe
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\bin\Debug\net9.0\GCD-Euclidean-algo.deps.json
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\bin\Debug\net9.0\GCD-Euclidean-algo.runtimeconfig.json
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\bin\Debug\net9.0\GCD-Euclidean-algo.dll
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\bin\Debug\net9.0\GCD-Euclidean-algo.pdb
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.AssemblyInfoInputs.cache
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.AssemblyInfo.cs
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.csproj.CoreCompileInputs.cache
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.dll
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\refint\GCD-Euclidean-algo.dll
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.pdb
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\GCD-Euclidean-algo.genruntimeconfig.cache
+C:\Users\Gogosh\RiderProjects\GCD-Euclidean-algo\GCD-Euclidean-algo\obj\Debug\net9.0\ref\GCD-Euclidean-algo.dll
