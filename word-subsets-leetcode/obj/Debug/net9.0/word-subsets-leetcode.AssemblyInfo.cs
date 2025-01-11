@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("word-subsets-leetcode")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ef936285f7a5ca0700466e0ebf1b14ff70c608c")]
 [assembly: System.Reflection.AssemblyProductAttribute("word-subsets-leetcode")]
 [assembly: System.Reflection.AssemblyTitleAttribute("word-subsets-leetcode")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
