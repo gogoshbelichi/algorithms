@@ -1,0 +1,14 @@
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.AssemblyInfoInputs.cache
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.AssemblyInfo.cs
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.csproj.CoreCompileInputs.cache
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\bin\Debug\net9.0\word-subsets-leetcode.exe
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\bin\Debug\net9.0\word-subsets-leetcode.deps.json
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\bin\Debug\net9.0\word-subsets-leetcode.runtimeconfig.json
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\bin\Debug\net9.0\word-subsets-leetcode.dll
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\bin\Debug\net9.0\word-subsets-leetcode.pdb
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.dll
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\refint\word-subsets-leetcode.dll
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.pdb
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.genruntimeconfig.cache
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\ref\word-subsets-leetcode.dll
