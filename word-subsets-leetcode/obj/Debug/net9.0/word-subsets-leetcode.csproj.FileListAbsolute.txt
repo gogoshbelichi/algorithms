@@ -12,3 +12,4 @@ C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\De
 C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.pdb
 C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.genruntimeconfig.cache
 C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\ref\word-subsets-leetcode.dll
+C:\Users\Gogosh\RiderProjects\word-subsets-leetcode\word-subsets-leetcode\obj\Debug\net9.0\word-subsets-leetcode.sourcelink.json

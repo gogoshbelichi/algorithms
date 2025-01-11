@@ -1,77 +1,66 @@
-﻿IList<string> WordSubsets(string[] toCheckThis, string[] useThis) {
+﻿IList<string> WordSubsets(string[] toCheckThis, string[] useThis)
+{
     var result = new List<string>();
-    Dictionary<char, int> comparative = CharMap(useThis);
+    Dictionary<char, int> comparative = BuildMaxCharMap(useThis);
+
     foreach (var str in toCheckThis)
     {
-        Dictionary<char, int> toCompare = StrCharMap(str, comparative);
-        
-        if (IsSubsetWithGreaterOrEqualValues(comparative, toCompare)) result.Add(str);
-        
-        /*if (!toCompare.All(kvp => comparative.ContainsKey(kvp.Key) && comparative[kvp.Key] == kvp.Value))
+        Dictionary<char, int> toCompare = BuildCharMap(str);
+
+        if (IsSubsetWithGreaterOrEqualValues(comparative, toCompare))
         {
             result.Add(str);
-        }*/
-        
-        /*foreach (var hash in comparative)
-        {
-            if (!toCompare.TryGetValue(hash.Key, out int value) || value != hash.Value)
-            {
-                continue;
-            }
         }
-        result.Add(str);*/
-        
     }
+
     return result;
-    //throw new NotImplementedException();
 }
 
-Dictionary<char, int> CharMap(string[] useThis)
+Dictionary<char, int> BuildMaxCharMap(string[] useThis)
 {
-    var charsMap = new Dictionary<char, int>();
-    for (int i = 0; i < useThis.Length; i++)
+    var maxCharMap = new Dictionary<char, int>();
+
+    foreach (var word in useThis)
     {
-        foreach (char c in useThis[i])
+        var currentCharMap = BuildCharMap(word);
+        foreach (var kvp in currentCharMap)
         {
-            if (!charsMap.ContainsKey(c))
+            if (!maxCharMap.ContainsKey(kvp.Key))
             {
-                charsMap.Add(c, 1);
+                maxCharMap[kvp.Key] = kvp.Value;
             }
             else
             {
-                charsMap[c]++;
+                maxCharMap[kvp.Key] = Math.Max(maxCharMap[kvp.Key], kvp.Value);
             }
         }
     }
-    return charsMap;
+
+    return maxCharMap;
 }
 
-Dictionary<char, int> StrCharMap(string useThis, Dictionary<char, int> comparative)
+Dictionary<char, int> BuildCharMap(string str)
 {
-    var charsMap = new Dictionary<char, int>();
-    foreach (char c in useThis)
+    var charMap = new Dictionary<char, int>();
+    foreach (char c in str)
     {
-        if (comparative.ContainsKey(c))
+        if (!charMap.ContainsKey(c))
         {
-            if (!charsMap.ContainsKey(c))
-            {
-                charsMap.Add(c, 1);
-            }
-            else
-            {
-                charsMap[c]++;
-            }
+            charMap[c] = 1;
+        }
+        else
+        {
+            charMap[c]++;
         }
     }
-    return charsMap;
+    return charMap;
 }
 
-bool IsSubsetWithGreaterOrEqualValues(Dictionary<char, int> standart, Dictionary<char, int> toCompare)
+bool IsSubsetWithGreaterOrEqualValues(Dictionary<char, int> comparative, Dictionary<char, int> toCompare)
 {
-    foreach (var kvp in toCompare)
+    foreach (var kvp in comparative)
     {
-        // Проверяем, есть ли ключ из dict2 в dict1 и его значение >= значения из dict2
-        if (!standart.TryGetValue(kvp.Key, out int value) || value < kvp.Value)
+        if (!toCompare.TryGetValue(kvp.Key, out int value) || value < kvp.Value)
         {
             return false;
         }
@@ -79,50 +68,13 @@ bool IsSubsetWithGreaterOrEqualValues(Dictionary<char, int> standart, Dictionary
     return true;
 }
 
-/*bool AreDictionariesEqual(Dictionary<char, int> a, Dictionary<char, int> b)
-{
-    foreach (var kvp in a)
-    {
-        if (!b.TryGetValue(kvp.Key, out int value) || kvp.Value != value)
-        {
-            return false;
-        }
-    }
-    return true;
-}*/
-
-string[] toCheckThis = ["acaac", "cccbb", "aacbb", "caacc", "bcbbb"];
-string[] useThis = ["c", "cc", "b"];
-Dictionary<char, int> test = CharMap(useThis);
-foreach (var hash in test)
-{
-    Console.WriteLine(hash);
-}
+// Тестовые данные
+string[] toCheckThis = { "acaac", "cccbb", "aacbb", "caacc", "bcbbb" };
+string[] useThis = { "c", "cc", "b" };
 
 IList<string> result = WordSubsets(toCheckThis, useThis);
+
 foreach (var str in result)
 {
     Console.WriteLine(str);
 }
-
-    // foreach (var toCheck in toCheckThis)
-    // {
-    //     var charsCount = 0;
-    //     var usedChecks = 0;
-    //     for (int i = 0; i < useThis.Length; i++)
-    //     {
-    //         foreach (char c in useThis[i])
-    //         {
-    //             charsCount++;
-    //             if (toCheck.Contains(c))
-    //             {
-    //                 usedChecks++;
-    //             }
-    //         }
-    //     }
-    //     if (usedChecks == charsCount)
-    //     {
-    //         result.Add(toCheck);
-    //     }
-    // }
-    // return result;
