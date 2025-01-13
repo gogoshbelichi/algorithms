@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "linked-list-tostring/1.0.0": {
+        "runtime": {
+          "linked-list-tostring.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "linked-list-tostring/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

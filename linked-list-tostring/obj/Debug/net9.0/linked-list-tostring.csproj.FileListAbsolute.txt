@@ -1,0 +1,14 @@
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\bin\Debug\net9.0\linked-list-tostring.exe
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\bin\Debug\net9.0\linked-list-tostring.deps.json
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\bin\Debug\net9.0\linked-list-tostring.runtimeconfig.json
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\bin\Debug\net9.0\linked-list-tostring.dll
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\bin\Debug\net9.0\linked-list-tostring.pdb
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.AssemblyInfoInputs.cache
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.AssemblyInfo.cs
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.csproj.CoreCompileInputs.cache
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.dll
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\refint\linked-list-tostring.dll
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.pdb
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\linked-list-tostring.genruntimeconfig.cache
+C:\Users\Gogosh\RiderProjects\linked-list-tistring\linked-list-tostring\obj\Debug\net9.0\ref\linked-list-tostring.dll
