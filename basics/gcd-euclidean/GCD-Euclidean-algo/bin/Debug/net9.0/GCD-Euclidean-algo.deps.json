@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "GCD-Euclidean-algo/1.0.0": {
+        "runtime": {
+          "GCD-Euclidean-algo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GCD-Euclidean-algo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
