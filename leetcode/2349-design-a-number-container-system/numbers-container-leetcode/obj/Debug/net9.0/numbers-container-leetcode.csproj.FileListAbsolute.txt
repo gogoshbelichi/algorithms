@@ -1,0 +1,14 @@
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.AssemblyInfoInputs.cache
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.AssemblyInfo.cs
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.csproj.CoreCompileInputs.cache
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\bin\Debug\net9.0\numbers-container-leetcode.exe
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\bin\Debug\net9.0\numbers-container-leetcode.deps.json
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\bin\Debug\net9.0\numbers-container-leetcode.runtimeconfig.json
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\bin\Debug\net9.0\numbers-container-leetcode.dll
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\bin\Debug\net9.0\numbers-container-leetcode.pdb
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.dll
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\refint\numbers-container-leetcode.dll
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.pdb
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\numbers-container-leetcode.genruntimeconfig.cache
+C:\Users\Gogosh\RiderProjects\numbers-container-leetcode\numbers-container-leetcode\obj\Debug\net9.0\ref\numbers-container-leetcode.dll
