@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/leetcode/">
+    <Project Path="leetcode/0021-merge-two-sorted-lists/merge-two-sorted-lists-leetcode/merge-two-sorted-lists-leetcode.csproj" />
+    <Project Path="leetcode/0916-word-subsets/word-subsets-leetcode/word-subsets-leetcode.csproj" />
+    <Project Path="leetcode/1414-min-fibonacci-numbers-sum-k/1414-leetcode/1414-leetcode.csproj" />
+    <Project Path="leetcode/1657-determine-if-two-strings-are-close/determine-if-two-strings-are-closed-leetcode/determine-if-two-strings-are-closed-leetcode.csproj" />
+    <Project Path="leetcode/1752-check-if-array-is-sorted-and-rotated/1752-leetcode/1752-leetcode.csproj" />
+    <Project Path="leetcode/1910-remove-all-occurrences-of-a-substring/1910-leetcode/1910-leetcode.csproj" />
+    <Project Path="leetcode/2349-design-a-number-container-system/numbers-container-leetcode/numbers-container-leetcode.csproj" />
+  </Folder>
+  <Folder Name="/codewars/">
+    <Project Path="codewars/es6-classes-animals-inheritance/codewars-es6-inheritence/codewars-es6-inheritence.csproj" />
+    <Project Path="codewars/event-delegate/event-delegate-codewars/event-delegate-codewars.csproj" />
+    <Project Path="codewars/gather-generics/gather-generics-codewars/gather-generics-codewars.csproj" />
+    <Project Path="codewars/human-readable-duration-format/human-readable-duration-format/human-readable-duration-format.csproj" />
+    <Project Path="codewars/linked-list-to-string/linked-list-tostring/linked-list-tostring.csproj" />
+    <Project Path="codewars/observed-pin/StudiesConsoleApp/StudiesConsoleApp.csproj" />
+    <Project Path="codewars/parseint-reloaded/parseInt-codewars/parseInt-codewars.csproj" />
+  </Folder>
+  <Folder Name="/basics/">
+    <Project Path="basics/gcd-euclidean/GCD-Euclidean-algo/GCD-Euclidean-algo.csproj" />
+    <Project Path="basics/recursive-array-print/recursivelyReturnArrayValues/recursivelyReturnArrayValues.csproj" />
+  </Folder>
+</Solution>
